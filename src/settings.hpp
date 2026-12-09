@@ -368,9 +368,9 @@ namespace
     };
 
     static const KonzetsuItemDesc kKonzetsuItems[3] = {
-        {"I: Obscure Path", "Grow a sense for the imperceptible."},
-        {"II: Twisting Path", "Slip free from time."},
-        {"III: Vast Path", "Reorient the world."},
+        {"Obscure Path", "Grow a sense\nfor the imperceptible"},
+        {"Twisting Path", "Slip free from time"},
+        {"Vast Path", "Reorient the world"},
     };
 } // namespace
 

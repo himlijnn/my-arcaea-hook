@@ -123,7 +123,7 @@ extern "C" void init(void)
     new_asm_func(
         on_userslot1_asm,
         cbz x9, L_fake;
-        ldr x9, [ x9, #0xd0 ]; cbz x9, L_fake; ldrb w17, [ x9, #0x28 ]; tbz w17, #0, L_sso; ldr x16, [ x9, #0x38 ]; cbz x16, L_fake; ldr x16, [ x9, #0x30 ]; cmp x16, #256; b.lo L_done; b L_fake; L_sso : cmp w17, #44; b.ls L_done; L_fake :; adrl x9, g_fake_user; L_done : b OFF_CHAR101USERNAME_NEXT);
+        ldr x9, [ x9, #0xd0 ]; cbz x9, L_fake; ldrb w17, [ x9, #0x28 ]; tbz w17, #0, L_sso; ldr x16, [ x9, #0x38 ]; cbz x16, L_fake; ldr x16, [ x9, #0x30 ]; cmp x16, #256; b.lo L_done; b L_fake; L_sso : cmp w17, #44; b.ls L_done; L_fake :; adrl x9, g_fake_user; L_done :; b OFF_CHAR101USERNAME_NEXT);
     patch_asm(OFF_Init, "b setupSkill", EXP_INIT);
     patch_asm(OFF_RefreshCharState, "b refresh_char_state_tramp_asm", EXP_REFRESH_CHAR_STATE);
     patch_asm(OFF_RenderCharUI, "b render_char_ui_tramp_asm", EXP_RENDER_CHAR_UI);
